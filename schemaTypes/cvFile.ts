@@ -10,6 +10,8 @@ export default {
       options: {
         accept: '.pdf',
       },
-    },
+      validation: (Rule: any) =>
+        Rule.required().error('Debes subir el archivo PDF del CV'),
+    }
   ],
 }

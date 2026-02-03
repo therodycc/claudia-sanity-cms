@@ -31,7 +31,6 @@ export default {
       name: 'order',
       title: 'Order',
       type: 'number',
-      description: 'Controls timeline order',
-    },
+    }
   ],
 }
